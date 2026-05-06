@@ -1,7 +1,7 @@
 # 🍔<ins>PROYECTO_FINAL_DeliGo</ins>
 Aplicacion de comida DeliGo Sergio, Antonio, Paula, Mario
 
-<img src="" width="200">
+<img src="./imagenesdelreadmeMD/LogoDeliGo.jpg.jpeg" width="200">
 
 # DeliGo — App de Comida a Domicilio
 
@@ -122,6 +122,14 @@ El archivo se genera en la carpeta `dist/`.
 * Gestionar platos
 * Ver usuarios
 
+### Repartidor
+
+* Ver sus pedidos
+* Camiar el estado de sus pedidos
+* Responder mensajes enviados por el cliente
+* Ver el detalledelpedido
+* Ver los pedidos pendientes y entregados que tiene
+
 ## Datos
 
 Los datos se guardan en local en:
@@ -132,7 +140,7 @@ documents/Deligo
 ## 🗄️ Base de datos
 
 El script `bdadeligo.sql` incluye:
-- **12 tablas** normalizadas (3FN)
+- **13 tablas** normalizadas (3FN)
 - **1 vista**: `resumen_pedidos`
 - **1 trigger**: `trg_auditoria_estado` — audita cambios de estado
 - **1 procedimiento**: `calcular_total_pedido` — calcula subtotal + IVA + envío
@@ -237,7 +245,7 @@ El objetivo es simular una aplicación real de pedidos de comida aplicando:
 ````
 Login.fxml
 ````
-<img src="src/main/resources/com/DeliGoClmages/login.png" width="700">
+<img src="./imagenesdelreadmeMD/ziniciarsesion.png" width="700">
 
 ### **Opciones de la página :**
 
@@ -256,7 +264,7 @@ Login.fxml
 ````
 Menu.fxml
 ````
-<img src="src/main/resources/com/Deles/images/menucliente.png" width="700">
+<img src="./imagenesdelreadmeMD/zclientemenu.png" width="700">
 
 ### **Opciones de la página :**
 
@@ -272,7 +280,7 @@ Menu.fxml
 ````
 Cart.fxml
 ````
-<img src="src/main/resources/com/Delias/images/carritocliente.png" width="700">
+<img src="./imagenesdelreadmeMD/zclientecarrito.png" width="700">
 
 ### **Opciones de la página :**
 
@@ -290,7 +298,7 @@ Cart.fxml
 ````
 Tracking.fxml
 ````
-<img src="src/main/resources/com/DeliGlasses/images/pedidoscliente.png" width="700">
+<img src="./imagenesdelreadmeMD/zclientepedidos.png" width="700">
 
 ### **Opciones de página :**
 
@@ -307,7 +315,7 @@ Tracking.fxml
 Admin.fxml
 ````
 
-<img src="src/main/resources/com/DeliGoClasimages/paneladmin.png" width="700">
+<img src="./imagenesdelreadmeMD/zpaneladminpedidos.png" width="700">
 
 ### **Opciones de pantalla :**
 
@@ -315,6 +323,22 @@ Admin.fxml
 - Actualiza la página para ver las mas recientes novedades o cambios en los datos
 - Arriba se pueden ver los pedidos del dia, los ingresos, la cocina y la valoracion media de la aplicación
 - Cierra sesión para salir
+---
+
+## Panel del repartidor
+````
+Repartidor.fxml
+````
+
+<img src="./imagenesdelreadmeMD/zpa" width="700">
+
+### **Opciones de pantalla :**
+
+- Ver los pedidos que se te han asignado
+- Actualizar el estado de los pedidos
+- Ver el detalle del pedido
+- Leer y responder los mensajes que te envia el cliente en cada pedido
+
 ---
 
 ## Elementos principales utilizados
