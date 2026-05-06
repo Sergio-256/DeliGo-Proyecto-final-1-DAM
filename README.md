@@ -330,7 +330,7 @@ Admin.fxml
 Repartidor.fxml
 ````
 
-<img src="./imagenesdelreadmeMD/zpa" width="700">
+<img src="./imagenesdelreadmeMD/zpanelrepartidor.jpg" width="700">
 
 ### **Opciones de pantalla :**
 
@@ -338,7 +338,8 @@ Repartidor.fxml
 - Actualizar el estado de los pedidos
 - Ver el detalle del pedido
 - Leer y responder los mensajes que te envia el cliente en cada pedido
-
+- Cerrar sesion abajo a la izquierda
+  
 ---
 
 ## Elementos principales utilizados
@@ -349,7 +350,7 @@ Repartidor.fxml
 | MySQL HeidiSQL | Motor de base de datos donde se crea la base de datos |
 | AWS EC2 | Instancia donde se ingresa la base de datos acabada para tenerla en web |
 | Scene Builder | Programa para renderizar las pantallas de la aplicaciones |
-
+| Imagenes Locales | Una carpeta en local para cargar las imagenes de la aplicación |
 ---
 
 ---
